@@ -1,0 +1,364 @@
+2026.06.21 19:53:16 INFO  Shutting down server
+2026.06.21 19:53:16 INFO  Memory monitor stopped
+2026.06.21 19:53:16 INFO  shutting down Metals
+2026.06.21 19:53:16 INFO  Exiting server
+2026.06.21 19:54:00 INFO  Started: Metals version 1.6.7 in folders '/home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores' for client Visual Studio Code 1.122.0.
+2026.06.21 19:54:00 INFO  time: initialize in 0.24s
+2026.06.21 19:54:00 INFO  Memory monitor started
+2026.06.21 19:54:06 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.21 19:55:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:19 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:55:19 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+jun. 21, 2026 7:55:19 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+2026.06.21 19:55:19 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:24 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:25 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:25 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:25 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:26 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:27 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:55:27 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:31 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:31 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:38 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 47
+2026.06.21 19:56:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:38 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 50
+jun. 21, 2026 7:56:38 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 51
+2026.06.21 19:56:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:41 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 56
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:41 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 58
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:41 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 65
+2026.06.21 19:56:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:42 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:48 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 72
+2026.06.21 19:56:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:56:48 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 74
+2026.06.21 19:56:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:49 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:50 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:53 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.21 19:56:53 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:56:54 WARN  Running javac-semanticdb failed for file:///home/laptop/Documentos/Beca%20Java%20Skill%20Banco%20de%20Chile/Estudio%20SPRING/cores/Core%20Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Output:
+
+2026.06.21 19:56:54 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:57:14 P. M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+jun. 21, 2026 7:57:16 P. M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+jun. 21, 2026 7:57:18 P. M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.21 19:57:31 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:35 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:35 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:57:36 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 99
+2026.06.21 19:57:35 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:40 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 7:57:40 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 104
+2026.06.21 19:57:40 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:40 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:40 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 19:57:41 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:03:20 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:03:21 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.21 20:03:21 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:03:24 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:07:45 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:03 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:03 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:05 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:07 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:09 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:29 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:30 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:29 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:29 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:30 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:31 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:36 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 8:08:38 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 165
+2026.06.21 20:08:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:46 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:46 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:47 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:49 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:55 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.21 20:08:55 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:55 WARN  Running javac-semanticdb failed for file:///home/laptop/Documentos/Beca%20Java%20Skill%20Banco%20de%20Chile/Estudio%20SPRING/cores/Core%20Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Output:
+
+2026.06.21 20:08:57 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:08:59 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:09:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:09:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.21 20:09:14 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 8:09:14 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+SEVERE: Internal error: java.lang.StringIndexOutOfBoundsException: begin -1, end 782, length 969
+java.util.concurrent.CompletionException: java.lang.StringIndexOutOfBoundsException: begin -1, end 782, length 969
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:332)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:347)
+	at java.base/java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:708)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2162)
+	at scala.meta.internal.metals.CancelTokens$.$anonfun$future$1(CancelTokens.scala:40)
+	at scala.meta.internal.metals.CancelTokens$.$anonfun$future$1$adapted(CancelTokens.scala:38)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.lang.StringIndexOutOfBoundsException: begin -1, end 782, length 969
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4606)
+	at java.base/java.lang.String.substring(String.java:2709)
+	at scala.meta.internal.pc.JavaMetalsGlobal.findIndentifierStartAndEnd(JavaMetalsGlobal.scala:87)
+	at scala.meta.internal.pc.JavaDefinitionProvider.$anonfun$definitionImpl$5(JavaDefinitionProvider.scala:122)
+	at scala.Option$WithFilter.map(Option.scala:242)
+	at scala.meta.internal.pc.JavaDefinitionProvider.definitionImpl(JavaDefinitionProvider.scala:70)
+	at scala.meta.internal.pc.JavaDefinitionProvider.definitionOffset(JavaDefinitionProvider.scala:53)
+	at scala.meta.internal.pc.JavaDefinitionProvider.definition(JavaDefinitionProvider.scala:31)
+	at scala.meta.internal.pc.JavaPresentationCompiler.definition(JavaPresentationCompiler.scala:98)
+	at scala.meta.internal.metals.Compilers.$anonfun$definition$1(Compilers.scala:1230)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$4(Compilers.scala:1543)
+	at scala.Option.map(Option.scala:242)
+	at scala.meta.internal.metals.Compilers.$anonfun$withPCAndAdjustLsp$3(Compilers.scala:1543)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.metals.Compilers.withPCAndAdjustLsp(Compilers.scala:1535)
+	at scala.meta.internal.metals.Compilers.definition(Compilers.scala:1221)
+	at scala.meta.internal.metals.Compilers.definition(Compilers.scala:1182)
+	at scala.meta.internal.metals.DefinitionProvider.fromCompiler$1(DefinitionProvider.scala:97)
+	at scala.meta.internal.metals.DefinitionProvider.$anonfun$definition$10(DefinitionProvider.scala:146)
+	at scala.meta.internal.metals.DefinitionProvider.$anonfun$definition$15(DefinitionProvider.scala:153)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:503)
+	... 3 more
+
+2026.06.21 20:11:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 21, 2026 8:11:27 P. M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.21 20:11:27 INFO  logging to files 
+2026.06.23 00:16:56 INFO  Started: Metals version 1.6.7 in folders '/home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores' for client Visual Studio Code 1.122.0.
+2026.06.23 00:16:56 INFO  time: initialize in 0.21s
+2026.06.23 00:16:56 INFO  Memory monitor started
+2026.06.23 00:17:05 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.06.23 00:18:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:18:17 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+jun. 23, 2026 12:18:17 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.06.23 00:18:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:18:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:18:19 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:18:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:18:43 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:19:34 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:21:06 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:21:07 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:21:07 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+2026.06.23 00:25:30 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:28:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:28:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:28:18 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+2026.06.23 00:28:31 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:29:50 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:29:50 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:29:50 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:29:51 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:29:52 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:29:53 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 41
+2026.06.23 00:32:22 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:32:22 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 45
+2026.06.23 00:32:22 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:32:22 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:33:09 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:33:09 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 00:33:09 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:33:09 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:33:09 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:33:10 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:34:26 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:38 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 00:37:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:39 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:37:53 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:38:14 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:44:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:44:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:44:19 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:46:23 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:46:23 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 80
+2026.06.23 00:46:23 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:46:23 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:46:23 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:46:24 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 82
+2026.06.23 00:46:24 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:48:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:06 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:06 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 00:53:06 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:53:06 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 102
+2026.06.23 00:53:06 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:53:07 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 103
+2026.06.23 00:53:07 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:07 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:53:13 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 114
+2026.06.23 00:53:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:16 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:16 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:53:19 WARN  Running javac-semanticdb failed for file:///home/laptop/Documentos/Beca%20Java%20Skill%20Banco%20de%20Chile/Estudio%20SPRING/cores/Core%20Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Output:
+
+2026.06.23 00:53:20 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:55:00 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:55:01 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 00:55:00 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 12:55:01 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 126
+2026.06.23 00:55:00 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:55:01 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:55:02 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:55:04 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 00:55:04 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:04:04 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:04:04 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:04:04 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:04:04 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 1:04:05 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 137
+2026.06.23 01:04:05 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:04:06 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:04:08 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:04:10 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 1:04:10 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 146
+2026.06.23 01:04:12 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:07:14 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:07:15 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:07:14 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:07:14 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:07:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:07:16 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:18 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:13:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 1:13:18 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 160
+2026.06.23 01:13:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:19 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:49 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:13:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:48 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:49 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:13:50 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:15:32 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:15:32 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:15:32 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:15:32 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:15:32 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:15:33 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:16:12 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:16:30 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:16:30 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:16:32 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:16:37 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 1:16:37 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 209
+2026.06.23 01:18:49 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:18:49 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:18:49 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 1:18:50 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 211
+2026.06.23 01:18:49 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:18:50 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:18:51 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:19:16 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:19:16 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:19:18 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:22:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:23:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:23:38 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:23:38 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:23:51 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:23:51 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:23:52 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:41:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:41:15 WARN  no build target for: /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java
+2026.06.23 01:41:15 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:41:17 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:41:56 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:41:57 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:41:56 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+jun. 23, 2026 1:41:58 A. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 246
+2026.06.23 01:41:58 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:42:13 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.
+2026.06.23 01:42:22 INFO  no build target found for /home/laptop/Documentos/Beca Java Skill Banco de Chile/Estudio SPRING/cores/Core Autores/autores/src/main/java/com/karen/autores/controladores/ControladorLibros.java. Using fallback presentation compiler.

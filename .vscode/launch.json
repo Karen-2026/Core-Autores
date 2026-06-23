@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AutoresApplication<autores>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.karen.autores.AutoresApplication",
+            "projectName": "autores",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
